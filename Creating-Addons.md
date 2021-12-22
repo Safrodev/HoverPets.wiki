@@ -1,3 +1,1 @@
-# Creating Addons
-
 Coming Soon
