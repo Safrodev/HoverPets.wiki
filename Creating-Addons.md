@@ -58,3 +58,30 @@ public class MyPet extends BasePetEntity {
     public void onRemoved(World world, PlayerEntity player) {}
 }
 ```
+
+# Registering Your Pet
+
+The last thing we need to do is register our pet item, pet, and pet renderer. The examples below show what it would be like rendering a normal pet with no changed features. You can change the model, dimensions, and other features how you wish.
+
+```
+public class MyMod implements ModInitializer {
+     @Override
+     public void onInitialize() {
+        public static final EntityType<MyPet> MY_PET = FabricEntityTypeBuilder.create(SpawnGroup.MISC, MyPet::new).fireImmune().dimensions(EntityDimensions.fixed(0.5f, 0.5f)).build());
+
+        FabricDefaultAttributeRegistry.register(MY_PET, MyPet.createPetAttributes());
+
+        public static final Item MY_PET = new PetItem(MY_PET, ...settings.maxCount(1)).setPerkTooltip("..key"));
+     }
+}
+```
+
+In your ``ClientModInitializer``:
+
+```
+public class MyModClient implements ClientModInitializer {
+     @Override
+     public void onInitializeClient() {
+          EntityRendererRegistry.register(MyMod.MY_PET, BasicPetRenderer::new);
+     }
+}
