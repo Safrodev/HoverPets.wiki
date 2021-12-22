@@ -1,6 +1,6 @@
 Note: In order to make an addon, you should know how to setup a Fabric mod and have some knowledge on Java
 
-# Adding the Dependency
+# Workspace Setup
 
 In your `build.gradle` file:
 ```
