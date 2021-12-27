@@ -65,13 +65,18 @@ The last thing we need to do is register our pet item, pet, and pet renderer. Th
 
 ```
 public class MyMod implements ModInitializer {
+
+     public static final EntityType<MyPet> MY_PET = FabricEntityTypeBuilder.create(SpawnGroup.MISC, 
+     MyPet::new).fireImmune().dimensions(EntityDimensions.fixed(0.5f, 0.5f)).build());
+
+     public static final Item MY_PET_ITEM = new PetItem(MY_PET, ...settings.maxCount(1)).setPerkTooltip("..key"));
+
      @Override
      public void onInitialize() {
-        public static final EntityType<MyPet> MY_PET = FabricEntityTypeBuilder.create(SpawnGroup.MISC, MyPet::new).fireImmune().dimensions(EntityDimensions.fixed(0.5f, 0.5f)).build());
+        Registry.register(Registry.ENTITY_TYPE, new Identifier(...), MY_PET);
+        Registry.register(Registry.ITEM, new Identifier(...), MY_PET_ITEM);
 
         FabricDefaultAttributeRegistry.register(MY_PET, MyPet.createPetAttributes());
-
-        public static final Item MY_PET = new PetItem(MY_PET, ...settings.maxCount(1)).setPerkTooltip("..key"));
      }
 }
 ```
