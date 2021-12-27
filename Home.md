@@ -17,4 +17,4 @@ Pets can be summoned by right-clicking its pet item. You can despawn and pickup 
 | Pufferfish | Poisons your attackers when you are below 3 hearts |
 | Magma Cube | Allows you to walk on lava |
 | Creeper | Creates an explosion where you die |
-| Panda | Allows you to eat bamboo as food |
+| Panda | Randomly replenishes a portion of your hunger |
