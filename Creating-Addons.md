@@ -15,7 +15,7 @@ dependencies {
 	        modImplementation 'com.github.Safrodev:HoverPets:VERSION'
 	}
 ```
-The latest version is: `0.1.0`
+The latest version is: `0.1.1`
 
 # Making a Pet Class
 
