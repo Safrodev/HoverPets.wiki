@@ -19,3 +19,5 @@ Pets can be summoned by right-clicking its pet item. You can despawn and pickup 
 | Creeper | Creates an explosion where you die |
 | Panda | Randomly replenishes a portion of your hunger |
 | Witch | Splashes Villagers, Iron Golems, and Players with healing potions |
+
+_Note: Earlier versions may not have some pets_
