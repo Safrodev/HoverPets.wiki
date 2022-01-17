@@ -18,3 +18,4 @@ Pets can be summoned by right-clicking its pet item. You can despawn and pickup 
 | Magma Cube | Allows you to walk on lava |
 | Creeper | Creates an explosion where you die |
 | Panda | Randomly replenishes a portion of your hunger |
+| Witch | Splashes Villagers, Iron Golems, and Players with healing potions |
