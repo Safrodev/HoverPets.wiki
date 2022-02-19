@@ -16,6 +16,7 @@ dependencies {
 	}
 ```
 The latest version is: `0.1.2`
+_Note: You may also use cursemaven if jitpack does not work_
 
 # Making a Pet Class
 
