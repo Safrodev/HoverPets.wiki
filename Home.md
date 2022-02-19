@@ -21,3 +21,9 @@ Pets can be summoned by right-clicking its pet item. You can despawn and pickup 
 | Witch | Splashes Villagers, Iron Golems, and Players with healing potions |
 
 _Note: Earlier versions may not have some pets_
+
+# Debugging and Tips
+
+As of v0.2.0, players with a permission level of 2 or higher may remove pets for other players. In the case that there is a problem with a pet or you simply don't want someone to have one, you can use one of two methods:
+1. Use the `removePet` command. Simply enter `/removePet XY` where XY is the player(s) whose pet(s) you would like to remove
+2. Use the `kill` command. Simple enter `/kill @e[type="hoverpets:XY"]` where XY is the id of the pet. **NOTE: Doing this will kill _every_ pet of that type**
