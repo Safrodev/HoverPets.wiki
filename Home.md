@@ -19,6 +19,7 @@ Pets can be summoned by right-clicking its pet item. You can despawn and pickup 
 | Creeper | Creates an explosion where you die |
 | Panda | Randomly replenishes a portion of your hunger |
 | Witch | Splashes Villagers, Iron Golems, and Players with healing potions |
+| Enderman | Teleports you 10 blocks forward when pressing the Pet Key. Cooldown: 5s |
 
 _Note: Earlier versions may not have some pets_
 
