@@ -15,7 +15,7 @@ dependencies {
 	        modImplementation 'com.github.Safrodev:HoverPets:VERSION'
 	}
 ```
-The latest version is: `0.2.0`
+The latest version is: `0.3.0`
 
 _Note: You may also use cursemaven if jitpack does not work_
 
@@ -58,6 +58,16 @@ public class MyPet extends BasePetEntity {
      * @param player - A Player object (the pet owner)
      */
     public void onRemoved(World world, PlayerEntity player) {}
+
+    /**
+     * Called when the player pressed the 'pet key' while having a pet equipped
+     * Used for pets with perks that aren't called every tick
+     * NOTE: This method is called on the server
+     *
+     * @param world - The player's world
+     * @param player - The player with the pet
+     */
+    public void onPetKey(World world, PlayerEntity player) {}
 }
 ```
 
