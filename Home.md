@@ -28,5 +28,5 @@ As of v0.2.0, players with a permission level of 2 or higher may remove pets for
 # Permissions
 
 As of v0.3.2, server owners & admins can use [LuckPerms](https://luckperms.net/) to set permissions for Hover Pets. 
-- To configure the usage of the `removePet` command, you can give the players the `hoverpets.removepet` permission, allowing them to use the command without be operator. 
+- To configure the usage of the `removePet` command, you can give the players the `hoverpets.removepet` permission, allowing them to use the command without being an operator. 
 - To configure which pets players can use, you can disable or enable the permission for the pet. The permission is structured as `hoverpets.allowed.pet_name`, where `pet_name` represents the ID of the pet. Example: `hoverpets.allowed.blaze_pet`
