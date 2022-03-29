@@ -1,7 +1,3 @@
-# Hover Pets Wiki
-
-Below is information on pets for users. Check the sidebar for help on creating pet addons.
-
 # Pets List
 
 Pets can be summoned by right-clicking its pet item. You can despawn and pickup your pet by right-clicking slightly below the spawned pet.
