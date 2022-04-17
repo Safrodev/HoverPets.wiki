@@ -15,7 +15,7 @@ dependencies {
 	        modImplementation 'com.github.Safrodev:HoverPets:VERSION'
 	}
 ```
-The latest version is: `0.3.0`
+The latest version is: `0.3.2`
 
 _Note: You may also use cursemaven if jitpack does not work_
 
